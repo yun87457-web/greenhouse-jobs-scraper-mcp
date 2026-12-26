@@ -1,0 +1,37 @@
+{
+  "name": "greenhouse-jobs-scraper-mcp",
+  "version": "2.0.0",
+  "description": "Fast Go MCP server for 5,642 live US & EU Greenhouse boards (191K+ hydrated jobs, refreshed every 2h) with multi-zone pay_input_ranges, ?questions=true, ?gh_jid= single-job lookup, 29 MB /offices streaming, official LinkedIn/YC/SEC firmographics, and Cross-ATS fallback.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "greenhouse-jobs-scraper-mcp": "bin/mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "greenhouse",
+    "greenhouse-jobs",
+    "jobs-api",
+    "careers",
+    "ats",
+    "hiring-signals",
+    "salary",
+    "y-combinator",
+    "apify"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yun87457-web/greenhouse-jobs-scraper-mcp.git"
+  },
+  "homepage": "https://yun87457-web.github.io/greenhouse-jobs-scraper-mcp/",
+  "mcpName": "io.github.yun87457-web/greenhouse-jobs-scraper-mcp"
+}
