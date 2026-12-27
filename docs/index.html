@@ -3,7 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Greenhouse Jobs Scraper — Live Employer Coverage Checker (5,642 Boards)</title>
+  <title>Greenhouse Jobs Scraper | Live Coverage Checker (5,642 Boards)</title>
+  <meta name="description" content="Search 5,642 live US &amp; EU Greenhouse boards (191K+ jobs, refreshed every 2 hours). Pure Go streaming API handles 46 MB boards for $1.00/1K jobs." />
+  <link rel="canonical" href="https://yun87457-web.github.io/greenhouse-jobs-scraper-mcp/" />
+  <meta property="og:title" content="Greenhouse Jobs Scraper | Live Coverage Checker (5,642 Boards)" />
+  <meta property="og:description" content="Search 5,642 live Greenhouse boards (191K+ jobs). Multi-zone USD pay, ?questions=true forms, 1,956 LinkedIn pages, 212 YC startups, and 319 SEC tickers." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yun87457-web.github.io/greenhouse-jobs-scraper-mcp/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/greenhouse-jobs-v20-comparison.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Greenhouse Jobs Scraper | Live Coverage Checker (5,642 Boards)" />
+  <meta name="twitter:description" content="Instant typeahead across 5,642 live US &amp; EU Greenhouse boards with LinkedIn, YC, and SEC metadata." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/greenhouse-jobs-v20-comparison.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Greenhouse Jobs Scraper & Global API",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Web, Linux, macOS, Windows",
+    "url": "https://yun87457-web.github.io/greenhouse-jobs-scraper-mcp/",
+    "downloadUrl": "https://apify.com/spiky_closet/greenhouse-jobs-scraper",
+    "image": "https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/greenhouse-jobs-v20-comparison.png",
+    "description": "Zero-browser Go Greenhouse jobs scraper and MCP server covering 5,642 live US & EU boards (191K+ jobs, refreshed every 2 hours) with multi-zone pay and ?questions=true forms.",
+    "author": {
+      "@type": "Organization",
+      "name": "AdPulse Labs",
+      "url": "https://github.com/yun87457-web/adpulse-mcp-servers"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free $5/mo Apify credit covers up to 5,000 jobs/month ($1.00/1K jobs, $0.70 Gold+, $0 start fee)."
+    },
+    "sameAs": [
+      "https://apify.com/spiky_closet/greenhouse-jobs-scraper",
+      "https://rapidapi.com/HYunLe/api/greenhouse-jobs-scraper-global-careers-api",
+      "https://api.market/store/adpulse-labs",
+      "https://zylalabs.com/api-marketplace/search+%26+discovery/greenhouse+jobs+scraper+global+careers+api/17538",
+      "https://github.com/yun87457-web/greenhouse-jobs-scraper-mcp",
+      "https://openagentgateway.shop/"
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #0b0f17;
@@ -23,24 +66,34 @@
       color: var(--text);
       line-height: 1.5;
     }
-    .wrap { max-width: 1060px; margin: 0 auto; padding: 36px 20px 64px; }
-    header { margin-bottom: 24px; }
-    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.02em; }
-    .sub { color: var(--muted); font-size: 15px; margin: 0 0 18px; }
-    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 48px; }
+    header { margin-bottom: 22px; }
+    .hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: center; margin-bottom: 18px; }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+    h1 { font-size: 27px; margin: 0 0 8px; letter-spacing: -0.02em; line-height: 1.2; }
+    .sub { color: var(--muted); font-size: 14.5px; margin: 0 0 14px; }
+    .bench { margin: 0; }
+    .bench img {
+      width: 100%; height: auto; display: block; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--card);
+    }
+    .bench figcaption { font-size: 11.5px; color: var(--muted); margin-top: 6px; text-align: right; }
+    .bench figcaption a { color: #6ee7b7; text-decoration: none; }
+    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
     .stat {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 10px 14px;
-      font-size: 13px;
+      font-size: 12.5px;
+      color: var(--muted);
     }
     .stat strong { color: #fff; font-size: 16px; display: block; }
-    .search-box { position: relative; margin-bottom: 14px; }
+    .search-box { position: relative; margin-bottom: 12px; }
     input[type="search"] {
       width: 100%;
-      padding: 15px 18px;
-      font-size: 16px;
+      padding: 14px 16px;
+      font-size: 15.5px;
       border-radius: 12px;
       border: 1px solid #2b3a55;
       background: #0f1522;
@@ -48,7 +101,7 @@
       outline: none;
     }
     input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(16,185,129,0.2); }
-    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; align-items: center; }
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; align-items: center; }
     select, button.pill {
       background: var(--card);
       color: var(--text);
@@ -59,7 +112,7 @@
       cursor: pointer;
     }
     button.pill.active { background: var(--accent); border-color: var(--accent); color: #052e16; font-weight: 600; }
-    .meta-bar { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 10px; }
+    .meta-bar { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 10px; gap: 8px; flex-wrap: wrap; }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; }
     .card {
       background: var(--card);
@@ -104,18 +157,29 @@
     }
     .btn:hover { background: #1f304d; border-color: var(--accent2); }
     .btn.primary { background: var(--accent); border-color: var(--accent); color: #052e16; font-weight: 600; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 8px; }
     .cta {
       display: inline-block;
-      padding: 10px 16px;
-      border-radius: 10px;
+      padding: 9px 14px;
+      border-radius: 9px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 14px;
+      font-size: 13px;
       background: var(--accent);
       color: #052e16;
     }
     .cta.secondary { background: var(--card); border: 1px solid var(--border); color: var(--text); }
+    .footer-links {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-row { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-bottom: 10px; align-items: center; }
+    .footer-row strong { color: var(--text); font-size: 12.5px; }
+    .footer-links a { color: #6ee7b7; text-decoration: none; }
+    .footer-links a:hover { text-decoration: underline; }
     .toast {
       position: fixed; bottom: 20px; right: 20px;
       background: #10b981; color: #052e16; font-weight: 600;
@@ -128,18 +192,29 @@
 <body>
   <div class="wrap">
     <header>
-      <h1>Greenhouse Jobs Scraper — Live Coverage Checker</h1>
-      <p class="sub">Instant client-side typeahead across 5,642 live-verified US &amp; EU Greenhouse employers (191K+ hydrated jobs, refreshed every 2 hours), with official LinkedIn company links, Y Combinator batches, and SEC EDGAR tickers. Type any company, domain, ticker, YC batch, or industry to verify coverage and copy a ready-to-run Apify JSON or MCP prompt.</p>
-      <div class="stats" id="stats">
-        <div class="stat"><strong id="st-boards">—</strong>Live Greenhouse Boards</div>
-        <div class="stat"><strong id="st-jobs">—</strong>Live Open Jobs</div>
-        <div class="stat"><strong id="st-li">—</strong>Official LinkedIn Pages</div>
-        <div class="stat"><strong id="st-yc">—</strong>YC &amp; SEC Public</div>
-        <div class="stat"><strong id="st-updated">—</strong>Last Verified (UTC)</div>
+      <div class="hero">
+        <div>
+          <h1>Greenhouse Jobs Scraper: Live Coverage Checker</h1>
+          <p class="sub">SpaceX (46 MB) and Stripe /offices (29 MB) choke buffered scrapers. This Go engine streams 5,642 live US &amp; EU Greenhouse boards (191K+ jobs, refreshed every 2 hours) with LinkedIn, YC, and SEC tags.</p>
+          <div class="cta-row">
+            <a class="cta" href="https://apify.com/spiky_closet/greenhouse-jobs-scraper" target="_blank" rel="noopener">Run on Apify ($1.00/1K, $0 Start)</a>
+            <a class="cta secondary" href="https://rapidapi.com/HYunLe/api/greenhouse-jobs-scraper-global-careers-api" target="_blank" rel="noopener">RapidAPI</a>
+            <a class="cta secondary" href="https://github.com/yun87457-web/greenhouse-jobs-scraper-mcp" target="_blank" rel="noopener">GitHub &amp; MCP</a>
+          </div>
+        </div>
+        <figure class="bench">
+          <a href="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/greenhouse-jobs-v20-comparison.png" target="_blank" rel="noopener">
+            <img src="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/greenhouse-jobs-v20-comparison.png" alt="Greenhouse Jobs Scraper v2.0 benchmark vs named Apify competitors" />
+          </a>
+          <figcaption>Measured Apify benchmark chart. <a href="https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/greenhouse-jobs-v20-comparison.png" target="_blank" rel="noopener">Open full PNG</a></figcaption>
+        </figure>
       </div>
-      <div class="cta-row">
-        <a class="cta" href="https://apify.com/spiky_closet/greenhouse-jobs-scraper" target="_blank" rel="noopener">Run on Apify ($1.00/1K · $0.70 Gold · $0 Start)</a>
-        <a class="cta secondary" href="https://github.com/yun87457-web/greenhouse-jobs-scraper-mcp" target="_blank" rel="noopener">GitHub &amp; MCP Docs</a>
+      <div class="stats" id="stats">
+        <div class="stat"><strong id="st-boards">-</strong>Live Greenhouse Boards</div>
+        <div class="stat"><strong id="st-jobs">-</strong>Live Open Jobs</div>
+        <div class="stat"><strong id="st-li">-</strong>Official LinkedIn Pages</div>
+        <div class="stat"><strong id="st-yc">-</strong>YC &amp; SEC Public</div>
+        <div class="stat"><strong id="st-updated">-</strong>Last Verified (UTC)</div>
       </div>
     </header>
 
@@ -153,9 +228,9 @@
       <button class="pill" id="btn-li">Has LinkedIn</button>
       <select id="sel-industry"><option value="">All Industries</option></select>
       <select id="sel-sort">
-        <option value="jobs">Sort: Open Jobs (High → Low)</option>
-        <option value="emp">Sort: Employees (High → Low)</option>
-        <option value="name">Sort: Name (A → Z)</option>
+        <option value="jobs">Sort: Open Jobs (High to Low)</option>
+        <option value="emp">Sort: Employees (High to Low)</option>
+        <option value="name">Sort: Name (A to Z)</option>
       </select>
     </div>
 
@@ -165,6 +240,27 @@
     </div>
 
     <div class="grid" id="grid"></div>
+
+    <footer class="footer-links">
+      <div class="footer-row">
+        <strong>Also Available On:</strong>
+        <a href="https://apify.com/spiky_closet/greenhouse-jobs-scraper" target="_blank" rel="noopener">Apify</a>
+        <a href="https://rapidapi.com/HYunLe/api/greenhouse-jobs-scraper-global-careers-api" target="_blank" rel="noopener">RapidAPI</a>
+        <a href="https://api.market/store/adpulse-labs" target="_blank" rel="noopener">API.market</a>
+        <a href="https://zylalabs.com/api-marketplace/search+%26+discovery/greenhouse+jobs+scraper+global+careers+api/17538" target="_blank" rel="noopener">Zyla (#17538)</a>
+        <a href="https://github.com/yun87457-web/adpulse-mcp-servers/blob/main/docs/o11-gateway.md#greenhouse" target="_blank" rel="noopener">o11 Docs</a>
+        <a href="https://github.com/yun87457-web/adpulse-mcp-servers" target="_blank" rel="noopener">AdPulse Labs Hub</a>
+        <a href="https://openagentgateway.shop/" target="_blank" rel="noopener">openagentgateway.shop</a>
+      </div>
+      <div class="footer-row">
+        <strong>More Coverage Checkers:</strong>
+        <a href="https://yun87457-web.github.io/workday-jobs-scraper-mcp/">Workday (2,687 portals)</a>
+        <a href="https://yun87457-web.github.io/ashby-jobs-scraper-mcp/">Ashby (3,683 public)</a>
+        <a href="https://yun87457-web.github.io/lever-jobs-scraper-mcp/">Lever US+EU (1,663)</a>
+        <a href="https://yun87457-web.github.io/linkedin-jobs-scraper-mcp/">LinkedIn 4-ATS (12,548 live)</a>
+      </div>
+      <div>Independent tool by AdPulse Labs. Not affiliated with Greenhouse Software or any listed employer.</div>
+    </footer>
   </div>
   <div class="toast" id="toast">Copied to clipboard</div>
 
@@ -286,7 +382,7 @@
         $("st-boards").textContent = fmt(data.totalBoards || emps.length);
         $("st-jobs").textContent = fmt(data.totalJobs);
         $("st-li").textContent = fmt(liCount);
-        $("st-yc").textContent = `${fmt(ycCount)} YC · ${fmt(pubCount)} SEC`;
+        $("st-yc").textContent = `${fmt(ycCount)} YC / ${fmt(pubCount)} SEC`;
         $("st-updated").textContent = (data.generatedAt || "").slice(0, 10);
 
         const indCount = {};
