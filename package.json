@@ -1,7 +1,7 @@
 {
   "name": "greenhouse-jobs-scraper-mcp",
   "version": "2.0.0",
-  "description": "Fast Go MCP server for 5,642 live US & EU Greenhouse boards (191K+ hydrated jobs, refreshed every 2h) with multi-zone pay_input_ranges, ?questions=true, ?gh_jid= single-job lookup, 29 MB /offices streaming, official LinkedIn/YC/SEC firmographics, and Cross-ATS fallback.",
+  "description": "Fast Go MCP server for 5,650 live US & EU Greenhouse boards (191K+ hydrated jobs, refreshed every 2h) with multi-zone pay_input_ranges, ?questions=true, ?gh_jid= single-job lookup, 29 MB /offices streaming, official LinkedIn/YC/SEC firmographics, and Cross-ATS fallback.",
   "type": "module",
   "license": "MIT",
   "bin": {
