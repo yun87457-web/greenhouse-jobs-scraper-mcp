@@ -2,6 +2,8 @@
 
 ![Ours - Greenhouse Jobs Scraper v2.0 vs named Apify competitors](https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/greenhouse-jobs-v20-comparison.png)
 
+[![yun87457-web/greenhouse-jobs-scraper-mcp MCP server](https://glama.ai/mcp/servers/yun87457-web/greenhouse-jobs-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yun87457-web/greenhouse-jobs-scraper-mcp)
+
 **Zero-browser Go Greenhouse jobs scraper, 191,214-job global search index across 5,650 live US & EU boards (refreshed every 2 hours), and Streamable HTTP + `npx` MCP server — with uncapped single-GET board pulls, multi-zone `pay_input_ranges`, typed `metadata`, full application form questions (`?questions=true`), single-job `?gh_jid=` resolution, 29 MB `/offices` streaming, official company LinkedIn URLs, YC/SEC/Wikidata firmographics, and Cross-ATS fallback.**
 
 - **[Run Greenhouse Jobs Scraper on Apify Store](https://apify.com/spiky_closet/greenhouse-jobs-scraper)** — **$0.50 / 1K jobs** ($0.35 Gold+ · **$0.75 / 1K summaries**, $0.50 Gold+ · **$0 start fee** · **1-job minimum** · filtered-out & closed rows cost **$0**). Free Apify accounts include $5/month credit (**up to 10,000 free jobs/month**).
